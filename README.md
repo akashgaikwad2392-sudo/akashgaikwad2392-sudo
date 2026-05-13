@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Akash Gaikwad 👋
 
-<!--
-**akashgaikwad2392-sudo/akashgaikwad2392-sudo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🏠 **Builder of GharDirect** — India's First 100% Free Property Platform
 
-Here are some ideas to get you started:
+## 🚀 Featured Project
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### GharDirect — No Broker. No Commission.
+
+> Connect directly with property owners across Navi Mumbai. Zero commission. Zero hidden fees. 100% free.
+
+**🔥 Features:**
+- 🔐 Google Login + Firebase Phone OTP
+- 🏘️ Browse, Filter & Save Properties
+- 🌙 Dark Mode
+- 💬 WhatsApp Share
+- 🗺️ Live Map View
+- 📱 Mobile First Design
+
+**🛠️ Built With:**
+HTML | CSS | JavaScript | Firebase | OpenStreetMap
+
+🔗 Live: https://akashgaikwad2392-sudo.github.io/GharDirect/ghardirect_firebase.html
+
+---
+
+*"Find Property. Skip the Broker."* 🏠
